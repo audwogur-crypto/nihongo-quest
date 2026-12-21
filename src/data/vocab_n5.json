@@ -1,0 +1,2212 @@
+[
+ {
+  "id": "w-ohayougozaimasu",
+  "word": "おはようございます",
+  "kana": "おはようございます",
+  "ko": "오하요-고자이마스",
+  "meaning": [
+   "안녕하세요 (아침 인사)"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-konnichiha",
+  "word": "こんにちは",
+  "kana": "こんにちは",
+  "ko": "콘니치와",
+  "meaning": [
+   "안녕하세요 (낮 인사)"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-konbanha",
+  "word": "こんばんは",
+  "kana": "こんばんは",
+  "ko": "콘반와",
+  "meaning": [
+   "안녕하세요 (저녁 인사)"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-oyasuminasai",
+  "word": "おやすみなさい",
+  "kana": "おやすみなさい",
+  "ko": "오야스미나사이",
+  "meaning": [
+   "안녕히 주무세요"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-sayounara",
+  "word": "さようなら",
+  "kana": "さようなら",
+  "ko": "사요-나라",
+  "meaning": [
+   "안녕히 가세요"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-arigatou",
+  "word": "ありがとう",
+  "kana": "ありがとう",
+  "ko": "아리가토-",
+  "meaning": [
+   "고마워"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-arigatougozaimasu",
+  "word": "ありがとうございます",
+  "kana": "ありがとうございます",
+  "ko": "아리가토-고자이마스",
+  "meaning": [
+   "감사합니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-sumimasen",
+  "word": "すみません",
+  "kana": "すみません",
+  "ko": "스미마센",
+  "meaning": [
+   "죄송합니다",
+   "실례합니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-gomennasai",
+  "word": "ごめんなさい",
+  "kana": "ごめんなさい",
+  "ko": "고멘나사이",
+  "meaning": [
+   "미안해요"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-hajimemashite",
+  "word": "はじめまして",
+  "kana": "はじめまして",
+  "ko": "하지메마시테",
+  "meaning": [
+   "처음 뵙겠습니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-yoroshikuonegaishimasu",
+  "word": "よろしくおねがいします",
+  "kana": "よろしくおねがいします",
+  "ko": "요로시쿠오네가이시마스",
+  "meaning": [
+   "잘 부탁드립니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-itadakimasu",
+  "word": "いただきます",
+  "kana": "いただきます",
+  "ko": "이타다키마스",
+  "meaning": [
+   "잘 먹겠습니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-gochisousamadeshita",
+  "word": "ごちそうさまでした",
+  "kana": "ごちそうさまでした",
+  "ko": "고치소-사마데시타",
+  "meaning": [
+   "잘 먹었습니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-ittekimasu",
+  "word": "いってきます",
+  "kana": "いってきます",
+  "ko": "잇테키마스",
+  "meaning": [
+   "다녀오겠습니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-tadaima",
+  "word": "ただいま",
+  "kana": "ただいま",
+  "ko": "타다이마",
+  "meaning": [
+   "다녀왔습니다"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-okaerinasai",
+  "word": "おかえりなさい",
+  "kana": "おかえりなさい",
+  "ko": "오카에리나사이",
+  "meaning": [
+   "어서 와요 (집에 돌아온 사람에게)"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-hai",
+  "word": "はい",
+  "kana": "はい",
+  "ko": "하이",
+  "meaning": [
+   "네"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-iie",
+  "word": "いいえ",
+  "kana": "いいえ",
+  "ko": "이-에",
+  "meaning": [
+   "아니요"
+  ],
+  "topic": "greeting",
+  "pos": "expr"
+ },
+ {
+  "id": "w-ichi",
+  "word": "一",
+  "kana": "いち",
+  "ko": "이치",
+  "meaning": [
+   "1 (일)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-ni",
+  "word": "二",
+  "kana": "に",
+  "ko": "니",
+  "meaning": [
+   "2 (이)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-san",
+  "word": "三",
+  "kana": "さん",
+  "ko": "산",
+  "meaning": [
+   "3 (삼)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-yon",
+  "word": "四",
+  "kana": "よん",
+  "ko": "욘",
+  "meaning": [
+   "4 (사)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-go",
+  "word": "五",
+  "kana": "ご",
+  "ko": "고",
+  "meaning": [
+   "5 (오)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-roku",
+  "word": "六",
+  "kana": "ろく",
+  "ko": "로쿠",
+  "meaning": [
+   "6 (육)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-nana",
+  "word": "七",
+  "kana": "なな",
+  "ko": "나나",
+  "meaning": [
+   "7 (칠)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-hachi",
+  "word": "八",
+  "kana": "はち",
+  "ko": "하치",
+  "meaning": [
+   "8 (팔)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-kyuu",
+  "word": "九",
+  "kana": "きゅう",
+  "ko": "큐-",
+  "meaning": [
+   "9 (구)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-juu",
+  "word": "十",
+  "kana": "じゅう",
+  "ko": "주-",
+  "meaning": [
+   "10 (십)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-hyaku",
+  "word": "百",
+  "kana": "ひゃく",
+  "ko": "햐쿠",
+  "meaning": [
+   "100 (백)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-sen",
+  "word": "千",
+  "kana": "せん",
+  "ko": "센",
+  "meaning": [
+   "1,000 (천)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-man",
+  "word": "万",
+  "kana": "まん",
+  "ko": "만",
+  "meaning": [
+   "10,000 (만)"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-en",
+  "word": "円",
+  "kana": "えん",
+  "ko": "엔",
+  "meaning": [
+   "엔 (일본 돈)"
+  ],
+  "topic": "number",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hitotsu",
+  "word": "一つ",
+  "kana": "ひとつ",
+  "ko": "히토츠",
+  "meaning": [
+   "한 개"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-futatsu",
+  "word": "二つ",
+  "kana": "ふたつ",
+  "ko": "후타츠",
+  "meaning": [
+   "두 개"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-mittsu",
+  "word": "三つ",
+  "kana": "みっつ",
+  "ko": "밋츠",
+  "meaning": [
+   "세 개"
+  ],
+  "topic": "number",
+  "pos": "num"
+ },
+ {
+  "id": "w-ikutsu",
+  "word": "いくつ",
+  "kana": "いくつ",
+  "ko": "이쿠츠",
+  "meaning": [
+   "몇 개"
+  ],
+  "topic": "number",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ikura",
+  "word": "いくら",
+  "kana": "いくら",
+  "ko": "이쿠라",
+  "meaning": [
+   "얼마"
+  ],
+  "topic": "number",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hanbun",
+  "word": "半分",
+  "kana": "はんぶん",
+  "ko": "한분",
+  "meaning": [
+   "절반"
+  ],
+  "topic": "number",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ima",
+  "word": "今",
+  "kana": "いま",
+  "ko": "이마",
+  "meaning": [
+   "지금"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kyou",
+  "word": "今日",
+  "kana": "きょう",
+  "ko": "쿄-",
+  "meaning": [
+   "오늘"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ashita",
+  "word": "明日",
+  "kana": "あした",
+  "ko": "아시타",
+  "meaning": [
+   "내일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kinou",
+  "word": "昨日",
+  "kana": "きのう",
+  "ko": "키노-",
+  "meaning": [
+   "어제"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-asa",
+  "word": "朝",
+  "kana": "あさ",
+  "ko": "아사",
+  "meaning": [
+   "아침"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hiru",
+  "word": "昼",
+  "kana": "ひる",
+  "ko": "히루",
+  "meaning": [
+   "낮"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-yoru",
+  "word": "夜",
+  "kana": "よる",
+  "ko": "요루",
+  "meaning": [
+   "밤"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-mainichi",
+  "word": "毎日",
+  "kana": "まいにち",
+  "ko": "마이니치",
+  "meaning": [
+   "매일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kotoshi",
+  "word": "今年",
+  "kana": "ことし",
+  "ko": "코토시",
+  "meaning": [
+   "올해"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-rainen",
+  "word": "来年",
+  "kana": "らいねん",
+  "ko": "라이넨",
+  "meaning": [
+   "내년"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kyonen",
+  "word": "去年",
+  "kana": "きょねん",
+  "ko": "쿄넨",
+  "meaning": [
+   "작년"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-senshuu",
+  "word": "先週",
+  "kana": "せんしゅう",
+  "ko": "센슈-",
+  "meaning": [
+   "지난주"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-konshuu",
+  "word": "今週",
+  "kana": "こんしゅう",
+  "ko": "콘슈-",
+  "meaning": [
+   "이번 주"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-raishuu",
+  "word": "来週",
+  "kana": "らいしゅう",
+  "ko": "라이슈-",
+  "meaning": [
+   "다음 주"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-gozen",
+  "word": "午前",
+  "kana": "ごぜん",
+  "ko": "고젠",
+  "meaning": [
+   "오전"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-gogo",
+  "word": "午後",
+  "kana": "ごご",
+  "ko": "고고",
+  "meaning": [
+   "오후"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-jikan",
+  "word": "時間",
+  "kana": "じかん",
+  "ko": "지칸",
+  "meaning": [
+   "시간"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-nanji",
+  "word": "何時",
+  "kana": "なんじ",
+  "ko": "난지",
+  "meaning": [
+   "몇 시"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-nichiyoubi",
+  "word": "日曜日",
+  "kana": "にちようび",
+  "ko": "니치요-비",
+  "meaning": [
+   "일요일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-getsuyoubi",
+  "word": "月曜日",
+  "kana": "げつようび",
+  "ko": "게츠요-비",
+  "meaning": [
+   "월요일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kayoubi",
+  "word": "火曜日",
+  "kana": "かようび",
+  "ko": "카요-비",
+  "meaning": [
+   "화요일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-suiyoubi",
+  "word": "水曜日",
+  "kana": "すいようび",
+  "ko": "스이요-비",
+  "meaning": [
+   "수요일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-mokuyoubi",
+  "word": "木曜日",
+  "kana": "もくようび",
+  "ko": "모쿠요-비",
+  "meaning": [
+   "목요일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kinyoubi",
+  "word": "金曜日",
+  "kana": "きんようび",
+  "ko": "킨요-비",
+  "meaning": [
+   "금요일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-doyoubi",
+  "word": "土曜日",
+  "kana": "どようび",
+  "ko": "도요-비",
+  "meaning": [
+   "토요일"
+  ],
+  "topic": "time",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kazoku",
+  "word": "家族",
+  "kana": "かぞく",
+  "ko": "카조쿠",
+  "meaning": [
+   "가족"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-chichi",
+  "word": "父",
+  "kana": "ちち",
+  "ko": "치치",
+  "meaning": [
+   "(나의) 아버지"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-haha",
+  "word": "母",
+  "kana": "はは",
+  "ko": "하하",
+  "meaning": [
+   "(나의) 어머니"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-otousan",
+  "word": "お父さん",
+  "kana": "おとうさん",
+  "ko": "오토-산",
+  "meaning": [
+   "아버지 (남의 아버지, 부를 때)"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-okaasan",
+  "word": "お母さん",
+  "kana": "おかあさん",
+  "ko": "오카-산",
+  "meaning": [
+   "어머니 (남의 어머니, 부를 때)"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ani",
+  "word": "兄",
+  "kana": "あに",
+  "ko": "아니",
+  "meaning": [
+   "(나의) 형·오빠"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ane",
+  "word": "姉",
+  "kana": "あね",
+  "ko": "아네",
+  "meaning": [
+   "(나의) 누나·언니"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-oniisan",
+  "word": "お兄さん",
+  "kana": "おにいさん",
+  "ko": "오니-산",
+  "meaning": [
+   "형·오빠 (남의 형, 부를 때)"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-oneesan",
+  "word": "お姉さん",
+  "kana": "おねえさん",
+  "ko": "오네-산",
+  "meaning": [
+   "누나·언니 (남의 누나, 부를 때)"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-otouto",
+  "word": "弟",
+  "kana": "おとうと",
+  "ko": "오토-토",
+  "meaning": [
+   "남동생"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-imouto",
+  "word": "妹",
+  "kana": "いもうと",
+  "ko": "이모-토",
+  "meaning": [
+   "여동생"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kodomo",
+  "word": "子ども",
+  "kana": "こども",
+  "ko": "코도모",
+  "meaning": [
+   "아이"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hito",
+  "word": "人",
+  "kana": "ひと",
+  "ko": "히토",
+  "meaning": [
+   "사람"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-otoko",
+  "word": "男",
+  "kana": "おとこ",
+  "ko": "오토코",
+  "meaning": [
+   "남자"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-onna",
+  "word": "女",
+  "kana": "おんな",
+  "ko": "온나",
+  "meaning": [
+   "여자"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-tomodachi",
+  "word": "友だち",
+  "kana": "ともだち",
+  "ko": "토모다치",
+  "meaning": [
+   "친구"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-sensei",
+  "word": "先生",
+  "kana": "せんせい",
+  "ko": "센세-",
+  "meaning": [
+   "선생님"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-gakusei",
+  "word": "学生",
+  "kana": "がくせい",
+  "ko": "가쿠세-",
+  "meaning": [
+   "학생"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-watashi",
+  "word": "私",
+  "kana": "わたし",
+  "ko": "와타시",
+  "meaning": [
+   "나",
+   "저"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-anata",
+  "word": "あなた",
+  "kana": "あなた",
+  "ko": "아나타",
+  "meaning": [
+   "당신"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-namae",
+  "word": "名前",
+  "kana": "なまえ",
+  "ko": "나마에",
+  "meaning": [
+   "이름"
+  ],
+  "topic": "family",
+  "pos": "noun"
+ },
+ {
+  "id": "w-gohan",
+  "word": "ご飯",
+  "kana": "ごはん",
+  "ko": "고한",
+  "meaning": [
+   "밥"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-mizu",
+  "word": "水",
+  "kana": "みず",
+  "ko": "미즈",
+  "meaning": [
+   "물"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ocha",
+  "word": "お茶",
+  "kana": "おちゃ",
+  "ko": "오차",
+  "meaning": [
+   "차"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-niku",
+  "word": "肉",
+  "kana": "にく",
+  "ko": "니쿠",
+  "meaning": [
+   "고기"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-sakana",
+  "word": "魚",
+  "kana": "さかな",
+  "ko": "사카나",
+  "meaning": [
+   "생선",
+   "물고기"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-yasai",
+  "word": "野菜",
+  "kana": "やさい",
+  "ko": "야사이",
+  "meaning": [
+   "채소"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kudamono",
+  "word": "果物",
+  "kana": "くだもの",
+  "ko": "쿠다모노",
+  "meaning": [
+   "과일"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-tamago",
+  "word": "卵",
+  "kana": "たまご",
+  "ko": "타마고",
+  "meaning": [
+   "달걀"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ringo",
+  "word": "りんご",
+  "kana": "りんご",
+  "ko": "린고",
+  "meaning": [
+   "사과"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-mikan",
+  "word": "みかん",
+  "kana": "みかん",
+  "ko": "미칸",
+  "meaning": [
+   "귤"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-sushi",
+  "word": "すし",
+  "kana": "すし",
+  "ko": "스시",
+  "meaning": [
+   "초밥"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-asagohan",
+  "word": "朝ご飯",
+  "kana": "あさごはん",
+  "ko": "아사고한",
+  "meaning": [
+   "아침밥"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hirugohan",
+  "word": "昼ご飯",
+  "kana": "ひるごはん",
+  "ko": "히루고한",
+  "meaning": [
+   "점심밥"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-bangohan",
+  "word": "晩ご飯",
+  "kana": "ばんごはん",
+  "ko": "반고한",
+  "meaning": [
+   "저녁밥"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-okashi",
+  "word": "お菓子",
+  "kana": "おかし",
+  "ko": "오카시",
+  "meaning": [
+   "과자"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kome",
+  "word": "米",
+  "kana": "こめ",
+  "ko": "코메",
+  "meaning": [
+   "쌀"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-satou",
+  "word": "砂糖",
+  "kana": "さとう",
+  "ko": "사토-",
+  "meaning": [
+   "설탕"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-bentou",
+  "word": "弁当",
+  "kana": "べんとう",
+  "ko": "벤토-",
+  "meaning": [
+   "도시락"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ryouri",
+  "word": "料理",
+  "kana": "りょうり",
+  "ko": "료-리",
+  "meaning": [
+   "요리"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-tabemono",
+  "word": "食べ物",
+  "kana": "たべもの",
+  "ko": "타베모노",
+  "meaning": [
+   "음식"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-nomimono",
+  "word": "飲み物",
+  "kana": "のみもの",
+  "ko": "노미모노",
+  "meaning": [
+   "음료"
+  ],
+  "topic": "food",
+  "pos": "noun"
+ },
+ {
+  "id": "w-gakkou",
+  "word": "学校",
+  "kana": "がっこう",
+  "ko": "갓코-",
+  "meaning": [
+   "학교"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ie",
+  "word": "家",
+  "kana": "いえ",
+  "ko": "이에",
+  "meaning": [
+   "집"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-eki",
+  "word": "駅",
+  "kana": "えき",
+  "ko": "에키",
+  "meaning": [
+   "역"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-mise",
+  "word": "店",
+  "kana": "みせ",
+  "ko": "미세",
+  "meaning": [
+   "가게"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-byouin",
+  "word": "病院",
+  "kana": "びょういん",
+  "ko": "뵤-인",
+  "meaning": [
+   "병원"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ginkou",
+  "word": "銀行",
+  "kana": "ぎんこう",
+  "ko": "긴코-",
+  "meaning": [
+   "은행"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-yuubinkyoku",
+  "word": "郵便局",
+  "kana": "ゆうびんきょく",
+  "ko": "유-빈쿄쿠",
+  "meaning": [
+   "우체국"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kouen",
+  "word": "公園",
+  "kana": "こうえん",
+  "ko": "코-엔",
+  "meaning": [
+   "공원"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-toshokan",
+  "word": "図書館",
+  "kana": "としょかん",
+  "ko": "토쇼칸",
+  "meaning": [
+   "도서관"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-daigaku",
+  "word": "大学",
+  "kana": "だいがく",
+  "ko": "다이가쿠",
+  "meaning": [
+   "대학교"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kaisha",
+  "word": "会社",
+  "kana": "かいしゃ",
+  "ko": "카이샤",
+  "meaning": [
+   "회사"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-heya",
+  "word": "部屋",
+  "kana": "へや",
+  "ko": "헤야",
+  "meaning": [
+   "방"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kyoushitsu",
+  "word": "教室",
+  "kana": "きょうしつ",
+  "ko": "쿄-시츠",
+  "meaning": [
+   "교실"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kuni",
+  "word": "国",
+  "kana": "くに",
+  "ko": "쿠니",
+  "meaning": [
+   "나라"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-nihon",
+  "word": "日本",
+  "kana": "にほん",
+  "ko": "니혼",
+  "meaning": [
+   "일본"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kankoku",
+  "word": "韓国",
+  "kana": "かんこく",
+  "ko": "칸코쿠",
+  "meaning": [
+   "한국"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-machi",
+  "word": "町",
+  "kana": "まち",
+  "ko": "마치",
+  "meaning": [
+   "마을",
+   "동네"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-michi",
+  "word": "道",
+  "kana": "みち",
+  "ko": "미치",
+  "meaning": [
+   "길"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-soto",
+  "word": "外",
+  "kana": "そと",
+  "ko": "소토",
+  "meaning": [
+   "밖"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-naka",
+  "word": "中",
+  "kana": "なか",
+  "ko": "나카",
+  "meaning": [
+   "안",
+   "속"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ue",
+  "word": "上",
+  "kana": "うえ",
+  "ko": "우에",
+  "meaning": [
+   "위"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-shita",
+  "word": "下",
+  "kana": "した",
+  "ko": "시타",
+  "meaning": [
+   "아래"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hidari",
+  "word": "左",
+  "kana": "ひだり",
+  "ko": "히다리",
+  "meaning": [
+   "왼쪽"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-migi",
+  "word": "右",
+  "kana": "みぎ",
+  "ko": "미기",
+  "meaning": [
+   "오른쪽"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-higashi",
+  "word": "東",
+  "kana": "ひがし",
+  "ko": "히가시",
+  "meaning": [
+   "동쪽"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-nishi",
+  "word": "西",
+  "kana": "にし",
+  "ko": "니시",
+  "meaning": [
+   "서쪽"
+  ],
+  "topic": "place",
+  "pos": "noun"
+ },
+ {
+  "id": "w-yama",
+  "word": "山",
+  "kana": "やま",
+  "ko": "야마",
+  "meaning": [
+   "산"
+  ],
+  "topic": "nature",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kawa",
+  "word": "川",
+  "kana": "かわ",
+  "ko": "카와",
+  "meaning": [
+   "강"
+  ],
+  "topic": "nature",
+  "pos": "noun"
+ },
+ {
+  "id": "w-umi",
+  "word": "海",
+  "kana": "うみ",
+  "ko": "우미",
+  "meaning": [
+   "바다"
+  ],
+  "topic": "nature",
+  "pos": "noun"
+ },
+ {
+  "id": "w-tenki",
+  "word": "天気",
+  "kana": "てんき",
+  "ko": "텐키",
+  "meaning": [
+   "날씨"
+  ],
+  "topic": "nature",
+  "pos": "noun"
+ },
+ {
+  "id": "w-ame",
+  "word": "雨",
+  "kana": "あめ",
+  "ko": "아메",
+  "meaning": [
+   "비"
+  ],
+  "topic": "nature",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hana",
+  "word": "花",
+  "kana": "はな",
+  "ko": "하나",
+  "meaning": [
+   "꽃"
+  ],
+  "topic": "nature",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hon",
+  "word": "本",
+  "kana": "ほん",
+  "ko": "혼",
+  "meaning": [
+   "책"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kaban",
+  "word": "かばん",
+  "kana": "かばん",
+  "ko": "카반",
+  "meaning": [
+   "가방"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kutsu",
+  "word": "靴",
+  "kana": "くつ",
+  "ko": "쿠츠",
+  "meaning": [
+   "신발"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-fuku",
+  "word": "服",
+  "kana": "ふく",
+  "ko": "후쿠",
+  "meaning": [
+   "옷"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-boushi",
+  "word": "帽子",
+  "kana": "ぼうし",
+  "ko": "보-시",
+  "meaning": [
+   "모자"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-tokei",
+  "word": "時計",
+  "kana": "とけい",
+  "ko": "토케-",
+  "meaning": [
+   "시계"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-denwa",
+  "word": "電話",
+  "kana": "でんわ",
+  "ko": "덴와",
+  "meaning": [
+   "전화"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kuruma",
+  "word": "車",
+  "kana": "くるま",
+  "ko": "쿠루마",
+  "meaning": [
+   "자동차"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-densha",
+  "word": "電車",
+  "kana": "でんしゃ",
+  "ko": "덴샤",
+  "meaning": [
+   "전철"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-jitensha",
+  "word": "自転車",
+  "kana": "じてんしゃ",
+  "ko": "지텐샤",
+  "meaning": [
+   "자전거"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-hikouki",
+  "word": "飛行機",
+  "kana": "ひこうき",
+  "ko": "히코-키",
+  "meaning": [
+   "비행기"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kasa",
+  "word": "傘",
+  "kana": "かさ",
+  "ko": "카사",
+  "meaning": [
+   "우산"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-tsukue",
+  "word": "机",
+  "kana": "つくえ",
+  "ko": "츠쿠에",
+  "meaning": [
+   "책상"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-enpitsu",
+  "word": "鉛筆",
+  "kana": "えんぴつ",
+  "ko": "엔피츠",
+  "meaning": [
+   "연필"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-kami",
+  "word": "紙",
+  "kana": "かみ",
+  "ko": "카미",
+  "meaning": [
+   "종이"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-saifu",
+  "word": "財布",
+  "kana": "さいふ",
+  "ko": "사이후",
+  "meaning": [
+   "지갑"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-shinbun",
+  "word": "新聞",
+  "kana": "しんぶん",
+  "ko": "신분",
+  "meaning": [
+   "신문"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-tegami",
+  "word": "手紙",
+  "kana": "てがみ",
+  "ko": "테가미",
+  "meaning": [
+   "편지"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-nihongo",
+  "word": "日本語",
+  "kana": "にほんご",
+  "ko": "니혼고",
+  "meaning": [
+   "일본어"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-eigo",
+  "word": "英語",
+  "kana": "えいご",
+  "ko": "에-고",
+  "meaning": [
+   "영어"
+  ],
+  "topic": "thing",
+  "pos": "noun"
+ },
+ {
+  "id": "w-taberu",
+  "word": "食べる",
+  "kana": "たべる",
+  "ko": "타베루",
+  "meaning": [
+   "먹다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-nomu",
+  "word": "飲む",
+  "kana": "のむ",
+  "ko": "노무",
+  "meaning": [
+   "마시다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-miru",
+  "word": "見る",
+  "kana": "みる",
+  "ko": "미루",
+  "meaning": [
+   "보다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-kiku",
+  "word": "聞く",
+  "kana": "きく",
+  "ko": "키쿠",
+  "meaning": [
+   "듣다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-yomu",
+  "word": "読む",
+  "kana": "よむ",
+  "ko": "요무",
+  "meaning": [
+   "읽다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-kaku",
+  "word": "書く",
+  "kana": "かく",
+  "ko": "카쿠",
+  "meaning": [
+   "쓰다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-hanasu",
+  "word": "話す",
+  "kana": "はなす",
+  "ko": "하나스",
+  "meaning": [
+   "이야기하다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-iku",
+  "word": "行く",
+  "kana": "いく",
+  "ko": "이쿠",
+  "meaning": [
+   "가다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-kuru",
+  "word": "来る",
+  "kana": "くる",
+  "ko": "쿠루",
+  "meaning": [
+   "오다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-kaeru",
+  "word": "帰る",
+  "kana": "かえる",
+  "ko": "카에루",
+  "meaning": [
+   "돌아가다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-kau",
+  "word": "買う",
+  "kana": "かう",
+  "ko": "카우",
+  "meaning": [
+   "사다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-neru",
+  "word": "寝る",
+  "kana": "ねる",
+  "ko": "네루",
+  "meaning": [
+   "자다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-okiru",
+  "word": "起きる",
+  "kana": "おきる",
+  "ko": "오키루",
+  "meaning": [
+   "일어나다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-yasumu",
+  "word": "休む",
+  "kana": "やすむ",
+  "ko": "야스무",
+  "meaning": [
+   "쉬다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-hataraku",
+  "word": "働く",
+  "kana": "はたらく",
+  "ko": "하타라쿠",
+  "meaning": [
+   "일하다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-benkyousuru",
+  "word": "勉強する",
+  "kana": "べんきょうする",
+  "ko": "벤쿄-스루",
+  "meaning": [
+   "공부하다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-au",
+  "word": "会う",
+  "kana": "あう",
+  "ko": "아우",
+  "meaning": [
+   "만나다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-matsu",
+  "word": "待つ",
+  "kana": "まつ",
+  "ko": "마츠",
+  "meaning": [
+   "기다리다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-wakaru",
+  "word": "分かる",
+  "kana": "わかる",
+  "ko": "와카루",
+  "meaning": [
+   "알다",
+   "이해하다"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-aru",
+  "word": "ある",
+  "kana": "ある",
+  "ko": "아루",
+  "meaning": [
+   "있다 (물건)"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-iru",
+  "word": "いる",
+  "kana": "いる",
+  "ko": "이루",
+  "meaning": [
+   "있다 (사람·동물)"
+  ],
+  "topic": "verb",
+  "pos": "verb"
+ },
+ {
+  "id": "w-ookii",
+  "word": "大きい",
+  "kana": "おおきい",
+  "ko": "오-키-",
+  "meaning": [
+   "크다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-chiisai",
+  "word": "小さい",
+  "kana": "ちいさい",
+  "ko": "치-사이",
+  "meaning": [
+   "작다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-takai",
+  "word": "高い",
+  "kana": "たかい",
+  "ko": "타카이",
+  "meaning": [
+   "비싸다",
+   "높다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-yasui",
+  "word": "安い",
+  "kana": "やすい",
+  "ko": "야스이",
+  "meaning": [
+   "싸다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-atarashii",
+  "word": "新しい",
+  "kana": "あたらしい",
+  "ko": "아타라시-",
+  "meaning": [
+   "새롭다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-furui",
+  "word": "古い",
+  "kana": "ふるい",
+  "ko": "후루이",
+  "meaning": [
+   "오래되다",
+   "낡다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-nagai",
+  "word": "長い",
+  "kana": "ながい",
+  "ko": "나가이",
+  "meaning": [
+   "길다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-mijikai",
+  "word": "短い",
+  "kana": "みじかい",
+  "ko": "미지카이",
+  "meaning": [
+   "짧다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-atsui",
+  "word": "暑い",
+  "kana": "あつい",
+  "ko": "아츠이",
+  "meaning": [
+   "덥다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-samui",
+  "word": "寒い",
+  "kana": "さむい",
+  "ko": "사무이",
+  "meaning": [
+   "춥다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-oishii",
+  "word": "おいしい",
+  "kana": "おいしい",
+  "ko": "오이시-",
+  "meaning": [
+   "맛있다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-ii",
+  "word": "いい",
+  "kana": "いい",
+  "ko": "이-",
+  "meaning": [
+   "좋다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-warui",
+  "word": "悪い",
+  "kana": "わるい",
+  "ko": "와루이",
+  "meaning": [
+   "나쁘다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-omoshiroi",
+  "word": "面白い",
+  "kana": "おもしろい",
+  "ko": "오모시로이",
+  "meaning": [
+   "재미있다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-tanoshii",
+  "word": "楽しい",
+  "kana": "たのしい",
+  "ko": "타노시-",
+  "meaning": [
+   "즐겁다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-isogashii",
+  "word": "忙しい",
+  "kana": "いそがしい",
+  "ko": "이소가시-",
+  "meaning": [
+   "바쁘다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-muzukashii",
+  "word": "難しい",
+  "kana": "むずかしい",
+  "ko": "무즈카시-",
+  "meaning": [
+   "어렵다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-shiroi",
+  "word": "白い",
+  "kana": "しろい",
+  "ko": "시로이",
+  "meaning": [
+   "하얗다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-akai",
+  "word": "赤い",
+  "kana": "あかい",
+  "ko": "아카이",
+  "meaning": [
+   "빨갛다"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-genki",
+  "word": "元気",
+  "kana": "げんき",
+  "ko": "겐키",
+  "meaning": [
+   "건강함",
+   "기운참"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-kirei",
+  "word": "きれい",
+  "kana": "きれい",
+  "ko": "키레-",
+  "meaning": [
+   "예쁨",
+   "깨끗함"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ },
+ {
+  "id": "w-suki",
+  "word": "好き",
+  "kana": "すき",
+  "ko": "스키",
+  "meaning": [
+   "좋아함"
+  ],
+  "topic": "adj",
+  "pos": "adj"
+ }
+]

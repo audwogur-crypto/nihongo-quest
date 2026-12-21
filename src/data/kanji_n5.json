@@ -1,0 +1,1846 @@
+[
+ {
+  "id": "kj-一",
+  "kanji": "一",
+  "meaning": "한 일",
+  "on": [
+   {
+    "kana": "イチ",
+    "ko": "이치"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ひと(つ)",
+    "ko": "히토(츠)"
+   }
+  ],
+  "primary": "イチ",
+  "group": "num1",
+  "examples": [
+   "w-ichi",
+   "w-hitotsu"
+  ]
+ },
+ {
+  "id": "kj-二",
+  "kanji": "二",
+  "meaning": "두 이",
+  "on": [
+   {
+    "kana": "ニ",
+    "ko": "니"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ふた(つ)",
+    "ko": "후타(츠)"
+   }
+  ],
+  "primary": "ニ",
+  "group": "num1",
+  "examples": [
+   "w-ni",
+   "w-futatsu"
+  ]
+ },
+ {
+  "id": "kj-三",
+  "kanji": "三",
+  "meaning": "석 삼",
+  "on": [
+   {
+    "kana": "サン",
+    "ko": "산"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "みっ(つ)",
+    "ko": "밋(츠)"
+   }
+  ],
+  "primary": "サン",
+  "group": "num1",
+  "examples": [
+   "w-san",
+   "w-mittsu"
+  ]
+ },
+ {
+  "id": "kj-四",
+  "kanji": "四",
+  "meaning": "넉 사",
+  "on": [
+   {
+    "kana": "シ",
+    "ko": "시"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "よん",
+    "ko": "욘"
+   },
+   {
+    "kana": "よっ(つ)",
+    "ko": "욧(츠)"
+   }
+  ],
+  "primary": "よん",
+  "group": "num1",
+  "examples": [
+   "w-yon"
+  ]
+ },
+ {
+  "id": "kj-五",
+  "kanji": "五",
+  "meaning": "다섯 오",
+  "on": [
+   {
+    "kana": "ゴ",
+    "ko": "고"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "いつ(つ)",
+    "ko": "이츠(츠)"
+   }
+  ],
+  "primary": "ゴ",
+  "group": "num1",
+  "examples": [
+   "w-go"
+  ]
+ },
+ {
+  "id": "kj-六",
+  "kanji": "六",
+  "meaning": "여섯 육",
+  "on": [
+   {
+    "kana": "ロク",
+    "ko": "로쿠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "むっ(つ)",
+    "ko": "뭇(츠)"
+   }
+  ],
+  "primary": "ロク",
+  "group": "num1",
+  "examples": [
+   "w-roku"
+  ]
+ },
+ {
+  "id": "kj-七",
+  "kanji": "七",
+  "meaning": "일곱 칠",
+  "on": [
+   {
+    "kana": "シチ",
+    "ko": "시치"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "なな",
+    "ko": "나나"
+   },
+   {
+    "kana": "なな(つ)",
+    "ko": "나나(츠)"
+   }
+  ],
+  "primary": "なな",
+  "group": "num1",
+  "examples": [
+   "w-nana"
+  ]
+ },
+ {
+  "id": "kj-八",
+  "kanji": "八",
+  "meaning": "여덟 팔",
+  "on": [
+   {
+    "kana": "ハチ",
+    "ko": "하치"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "やっ(つ)",
+    "ko": "얏(츠)"
+   }
+  ],
+  "primary": "ハチ",
+  "group": "num1",
+  "examples": [
+   "w-hachi"
+  ]
+ },
+ {
+  "id": "kj-九",
+  "kanji": "九",
+  "meaning": "아홉 구",
+  "on": [
+   {
+    "kana": "キュウ",
+    "ko": "큐-"
+   },
+   {
+    "kana": "ク",
+    "ko": "쿠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ここの(つ)",
+    "ko": "코코노(츠)"
+   }
+  ],
+  "primary": "キュウ",
+  "group": "num1",
+  "examples": [
+   "w-kyuu"
+  ]
+ },
+ {
+  "id": "kj-十",
+  "kanji": "十",
+  "meaning": "열 십",
+  "on": [
+   {
+    "kana": "ジュウ",
+    "ko": "주-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "とお",
+    "ko": "토-"
+   }
+  ],
+  "primary": "ジュウ",
+  "group": "num1",
+  "examples": [
+   "w-juu"
+  ]
+ },
+ {
+  "id": "kj-日",
+  "kanji": "日",
+  "meaning": "날 일",
+  "on": [
+   {
+    "kana": "ニチ",
+    "ko": "니치"
+   },
+   {
+    "kana": "ジツ",
+    "ko": "지츠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ひ",
+    "ko": "히"
+   },
+   {
+    "kana": "か",
+    "ko": "카"
+   }
+  ],
+  "primary": "ニチ",
+  "group": "day",
+  "examples": [
+   "w-nichiyoubi",
+   "w-mainichi"
+  ]
+ },
+ {
+  "id": "kj-月",
+  "kanji": "月",
+  "meaning": "달 월",
+  "on": [
+   {
+    "kana": "ゲツ",
+    "ko": "게츠"
+   },
+   {
+    "kana": "ガツ",
+    "ko": "가츠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "つき",
+    "ko": "츠키"
+   }
+  ],
+  "primary": "ゲツ",
+  "group": "day",
+  "examples": [
+   "w-getsuyoubi"
+  ]
+ },
+ {
+  "id": "kj-火",
+  "kanji": "火",
+  "meaning": "불 화",
+  "on": [
+   {
+    "kana": "カ",
+    "ko": "카"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ひ",
+    "ko": "히"
+   }
+  ],
+  "primary": "カ",
+  "group": "day",
+  "examples": [
+   "w-kayoubi"
+  ]
+ },
+ {
+  "id": "kj-水",
+  "kanji": "水",
+  "meaning": "물 수",
+  "on": [
+   {
+    "kana": "スイ",
+    "ko": "스이"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "みず",
+    "ko": "미즈"
+   }
+  ],
+  "primary": "みず",
+  "group": "day",
+  "examples": [
+   "w-mizu",
+   "w-suiyoubi"
+  ]
+ },
+ {
+  "id": "kj-木",
+  "kanji": "木",
+  "meaning": "나무 목",
+  "on": [
+   {
+    "kana": "モク",
+    "ko": "모쿠"
+   },
+   {
+    "kana": "ボク",
+    "ko": "보쿠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "き",
+    "ko": "키"
+   }
+  ],
+  "primary": "モク",
+  "group": "day",
+  "examples": [
+   "w-mokuyoubi"
+  ]
+ },
+ {
+  "id": "kj-金",
+  "kanji": "金",
+  "meaning": "쇠 금",
+  "on": [
+   {
+    "kana": "キン",
+    "ko": "킨"
+   },
+   {
+    "kana": "コン",
+    "ko": "콘"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "かね",
+    "ko": "카네"
+   }
+  ],
+  "primary": "キン",
+  "group": "day",
+  "examples": [
+   "w-kinyoubi"
+  ]
+ },
+ {
+  "id": "kj-土",
+  "kanji": "土",
+  "meaning": "흙 토",
+  "on": [
+   {
+    "kana": "ド",
+    "ko": "도"
+   },
+   {
+    "kana": "ト",
+    "ko": "토"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "つち",
+    "ko": "츠치"
+   }
+  ],
+  "primary": "ド",
+  "group": "day",
+  "examples": [
+   "w-doyoubi"
+  ]
+ },
+ {
+  "id": "kj-百",
+  "kanji": "百",
+  "meaning": "일백 백",
+  "on": [
+   {
+    "kana": "ヒャク",
+    "ko": "햐쿠"
+   }
+  ],
+  "kun": [],
+  "primary": "ヒャク",
+  "group": "day",
+  "examples": [
+   "w-hyaku"
+  ]
+ },
+ {
+  "id": "kj-千",
+  "kanji": "千",
+  "meaning": "일천 천",
+  "on": [
+   {
+    "kana": "セン",
+    "ko": "센"
+   }
+  ],
+  "kun": [],
+  "primary": "セン",
+  "group": "day",
+  "examples": [
+   "w-sen"
+  ]
+ },
+ {
+  "id": "kj-万",
+  "kanji": "万",
+  "meaning": "일만 만",
+  "on": [
+   {
+    "kana": "マン",
+    "ko": "만"
+   },
+   {
+    "kana": "バン",
+    "ko": "반"
+   }
+  ],
+  "kun": [],
+  "primary": "マン",
+  "group": "day",
+  "examples": [
+   "w-man"
+  ]
+ },
+ {
+  "id": "kj-円",
+  "kanji": "円",
+  "meaning": "둥글 원",
+  "on": [
+   {
+    "kana": "エン",
+    "ko": "엔"
+   }
+  ],
+  "kun": [],
+  "primary": "エン",
+  "group": "time",
+  "examples": [
+   "w-en"
+  ]
+ },
+ {
+  "id": "kj-半",
+  "kanji": "半",
+  "meaning": "반 반",
+  "on": [
+   {
+    "kana": "ハン",
+    "ko": "한"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "なか(ば)",
+    "ko": "나카(바)"
+   }
+  ],
+  "primary": "ハン",
+  "group": "time",
+  "examples": [
+   "w-hanbun"
+  ]
+ },
+ {
+  "id": "kj-年",
+  "kanji": "年",
+  "meaning": "해 년",
+  "on": [
+   {
+    "kana": "ネン",
+    "ko": "넨"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "とし",
+    "ko": "토시"
+   }
+  ],
+  "primary": "ネン",
+  "group": "time",
+  "examples": [
+   "w-rainen",
+   "w-kyonen"
+  ]
+ },
+ {
+  "id": "kj-時",
+  "kanji": "時",
+  "meaning": "때 시",
+  "on": [
+   {
+    "kana": "ジ",
+    "ko": "지"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "とき",
+    "ko": "토키"
+   }
+  ],
+  "primary": "ジ",
+  "group": "time",
+  "examples": [
+   "w-nanji",
+   "w-jikan"
+  ]
+ },
+ {
+  "id": "kj-分",
+  "kanji": "分",
+  "meaning": "나눌 분",
+  "on": [
+   {
+    "kana": "ブン",
+    "ko": "분"
+   },
+   {
+    "kana": "フン",
+    "ko": "훈"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "わ(かる)",
+    "ko": "와(카루)"
+   }
+  ],
+  "primary": "ブン",
+  "group": "time",
+  "examples": [
+   "w-hanbun",
+   "w-wakaru"
+  ]
+ },
+ {
+  "id": "kj-週",
+  "kanji": "週",
+  "meaning": "주일 주",
+  "on": [
+   {
+    "kana": "シュウ",
+    "ko": "슈-"
+   }
+  ],
+  "kun": [],
+  "primary": "シュウ",
+  "group": "time",
+  "examples": [
+   "w-senshuu",
+   "w-raishuu"
+  ]
+ },
+ {
+  "id": "kj-今",
+  "kanji": "今",
+  "meaning": "이제 금",
+  "on": [
+   {
+    "kana": "コン",
+    "ko": "콘"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "いま",
+    "ko": "이마"
+   }
+  ],
+  "primary": "いま",
+  "group": "time",
+  "examples": [
+   "w-ima",
+   "w-konshuu"
+  ]
+ },
+ {
+  "id": "kj-午",
+  "kanji": "午",
+  "meaning": "낮 오",
+  "on": [
+   {
+    "kana": "ゴ",
+    "ko": "고"
+   }
+  ],
+  "kun": [],
+  "primary": "ゴ",
+  "group": "time",
+  "examples": [
+   "w-gozen",
+   "w-gogo"
+  ]
+ },
+ {
+  "id": "kj-前",
+  "kanji": "前",
+  "meaning": "앞 전",
+  "on": [
+   {
+    "kana": "ゼン",
+    "ko": "젠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "まえ",
+    "ko": "마에"
+   }
+  ],
+  "primary": "まえ",
+  "group": "time",
+  "examples": [
+   "w-namae",
+   "w-gozen"
+  ]
+ },
+ {
+  "id": "kj-後",
+  "kanji": "後",
+  "meaning": "뒤 후",
+  "on": [
+   {
+    "kana": "ゴ",
+    "ko": "고"
+   },
+   {
+    "kana": "コウ",
+    "ko": "코-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "あと",
+    "ko": "아토"
+   },
+   {
+    "kana": "うし(ろ)",
+    "ko": "우시(로)"
+   }
+  ],
+  "primary": "ゴ",
+  "group": "time",
+  "examples": [
+   "w-gogo"
+  ]
+ },
+ {
+  "id": "kj-毎",
+  "kanji": "毎",
+  "meaning": "매양 매",
+  "on": [
+   {
+    "kana": "マイ",
+    "ko": "마이"
+   }
+  ],
+  "kun": [],
+  "primary": "マイ",
+  "group": "time",
+  "examples": [
+   "w-mainichi"
+  ]
+ },
+ {
+  "id": "kj-上",
+  "kanji": "上",
+  "meaning": "위 상",
+  "on": [
+   {
+    "kana": "ジョウ",
+    "ko": "조-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "うえ",
+    "ko": "우에"
+   }
+  ],
+  "primary": "うえ",
+  "group": "place",
+  "examples": [
+   "w-ue"
+  ]
+ },
+ {
+  "id": "kj-下",
+  "kanji": "下",
+  "meaning": "아래 하",
+  "on": [
+   {
+    "kana": "カ",
+    "ko": "카"
+   },
+   {
+    "kana": "ゲ",
+    "ko": "게"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "した",
+    "ko": "시타"
+   }
+  ],
+  "primary": "した",
+  "group": "place",
+  "examples": [
+   "w-shita"
+  ]
+ },
+ {
+  "id": "kj-中",
+  "kanji": "中",
+  "meaning": "가운데 중",
+  "on": [
+   {
+    "kana": "チュウ",
+    "ko": "추-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "なか",
+    "ko": "나카"
+   }
+  ],
+  "primary": "なか",
+  "group": "place",
+  "examples": [
+   "w-naka"
+  ]
+ },
+ {
+  "id": "kj-左",
+  "kanji": "左",
+  "meaning": "왼 좌",
+  "on": [
+   {
+    "kana": "サ",
+    "ko": "사"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ひだり",
+    "ko": "히다리"
+   }
+  ],
+  "primary": "ひだり",
+  "group": "place",
+  "examples": [
+   "w-hidari"
+  ]
+ },
+ {
+  "id": "kj-右",
+  "kanji": "右",
+  "meaning": "오른 우",
+  "on": [
+   {
+    "kana": "ウ",
+    "ko": "우"
+   },
+   {
+    "kana": "ユウ",
+    "ko": "유-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "みぎ",
+    "ko": "미기"
+   }
+  ],
+  "primary": "みぎ",
+  "group": "place",
+  "examples": [
+   "w-migi"
+  ]
+ },
+ {
+  "id": "kj-外",
+  "kanji": "外",
+  "meaning": "바깥 외",
+  "on": [
+   {
+    "kana": "ガイ",
+    "ko": "가이"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "そと",
+    "ko": "소토"
+   }
+  ],
+  "primary": "そと",
+  "group": "place",
+  "examples": [
+   "w-soto"
+  ]
+ },
+ {
+  "id": "kj-東",
+  "kanji": "東",
+  "meaning": "동녘 동",
+  "on": [
+   {
+    "kana": "トウ",
+    "ko": "토-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ひがし",
+    "ko": "히가시"
+   }
+  ],
+  "primary": "ひがし",
+  "group": "place",
+  "examples": [
+   "w-higashi"
+  ]
+ },
+ {
+  "id": "kj-西",
+  "kanji": "西",
+  "meaning": "서녘 서",
+  "on": [
+   {
+    "kana": "セイ",
+    "ko": "세-"
+   },
+   {
+    "kana": "サイ",
+    "ko": "사이"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "にし",
+    "ko": "니시"
+   }
+  ],
+  "primary": "にし",
+  "group": "place",
+  "examples": [
+   "w-nishi"
+  ]
+ },
+ {
+  "id": "kj-人",
+  "kanji": "人",
+  "meaning": "사람 인",
+  "on": [
+   {
+    "kana": "ジン",
+    "ko": "진"
+   },
+   {
+    "kana": "ニン",
+    "ko": "닌"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ひと",
+    "ko": "히토"
+   }
+  ],
+  "primary": "ひと",
+  "group": "people",
+  "examples": [
+   "w-hito"
+  ]
+ },
+ {
+  "id": "kj-子",
+  "kanji": "子",
+  "meaning": "아들 자",
+  "on": [
+   {
+    "kana": "シ",
+    "ko": "시"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "こ",
+    "ko": "코"
+   }
+  ],
+  "primary": "こ",
+  "group": "people",
+  "examples": [
+   "w-kodomo"
+  ]
+ },
+ {
+  "id": "kj-女",
+  "kanji": "女",
+  "meaning": "여자 녀",
+  "on": [
+   {
+    "kana": "ジョ",
+    "ko": "조"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "おんな",
+    "ko": "온나"
+   }
+  ],
+  "primary": "おんな",
+  "group": "people",
+  "examples": [
+   "w-onna"
+  ]
+ },
+ {
+  "id": "kj-男",
+  "kanji": "男",
+  "meaning": "사내 남",
+  "on": [
+   {
+    "kana": "ダン",
+    "ko": "단"
+   },
+   {
+    "kana": "ナン",
+    "ko": "난"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "おとこ",
+    "ko": "오토코"
+   }
+  ],
+  "primary": "おとこ",
+  "group": "people",
+  "examples": [
+   "w-otoko"
+  ]
+ },
+ {
+  "id": "kj-父",
+  "kanji": "父",
+  "meaning": "아버지 부",
+  "on": [
+   {
+    "kana": "フ",
+    "ko": "후"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ちち",
+    "ko": "치치"
+   }
+  ],
+  "primary": "ちち",
+  "group": "people",
+  "examples": [
+   "w-chichi",
+   "w-otousan"
+  ]
+ },
+ {
+  "id": "kj-母",
+  "kanji": "母",
+  "meaning": "어머니 모",
+  "on": [
+   {
+    "kana": "ボ",
+    "ko": "보"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "はは",
+    "ko": "하하"
+   }
+  ],
+  "primary": "はは",
+  "group": "people",
+  "examples": [
+   "w-haha",
+   "w-okaasan"
+  ]
+ },
+ {
+  "id": "kj-友",
+  "kanji": "友",
+  "meaning": "벗 우",
+  "on": [
+   {
+    "kana": "ユウ",
+    "ko": "유-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "とも",
+    "ko": "토모"
+   }
+  ],
+  "primary": "とも",
+  "group": "people",
+  "examples": [
+   "w-tomodachi"
+  ]
+ },
+ {
+  "id": "kj-先",
+  "kanji": "先",
+  "meaning": "먼저 선",
+  "on": [
+   {
+    "kana": "セン",
+    "ko": "센"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "さき",
+    "ko": "사키"
+   }
+  ],
+  "primary": "セン",
+  "group": "people",
+  "examples": [
+   "w-sensei",
+   "w-senshuu"
+  ]
+ },
+ {
+  "id": "kj-生",
+  "kanji": "生",
+  "meaning": "날 생",
+  "on": [
+   {
+    "kana": "セイ",
+    "ko": "세-"
+   },
+   {
+    "kana": "ショウ",
+    "ko": "쇼-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "い(きる)",
+    "ko": "이(키루)"
+   },
+   {
+    "kana": "う(まれる)",
+    "ko": "우(마레루)"
+   }
+  ],
+  "primary": "セイ",
+  "group": "people",
+  "examples": [
+   "w-gakusei",
+   "w-sensei"
+  ]
+ },
+ {
+  "id": "kj-学",
+  "kanji": "学",
+  "meaning": "배울 학",
+  "on": [
+   {
+    "kana": "ガク",
+    "ko": "가쿠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "まな(ぶ)",
+    "ko": "마나(부)"
+   }
+  ],
+  "primary": "ガク",
+  "group": "school",
+  "examples": [
+   "w-gakkou",
+   "w-daigaku"
+  ]
+ },
+ {
+  "id": "kj-校",
+  "kanji": "校",
+  "meaning": "학교 교",
+  "on": [
+   {
+    "kana": "コウ",
+    "ko": "코-"
+   }
+  ],
+  "kun": [],
+  "primary": "コウ",
+  "group": "school",
+  "examples": [
+   "w-gakkou"
+  ]
+ },
+ {
+  "id": "kj-名",
+  "kanji": "名",
+  "meaning": "이름 명",
+  "on": [
+   {
+    "kana": "メイ",
+    "ko": "메-"
+   },
+   {
+    "kana": "ミョウ",
+    "ko": "묘-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "な",
+    "ko": "나"
+   }
+  ],
+  "primary": "な",
+  "group": "school",
+  "examples": [
+   "w-namae"
+  ]
+ },
+ {
+  "id": "kj-何",
+  "kanji": "何",
+  "meaning": "어찌 하",
+  "on": [
+   {
+    "kana": "カ",
+    "ko": "카"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "なに",
+    "ko": "나니"
+   },
+   {
+    "kana": "なん",
+    "ko": "난"
+   }
+  ],
+  "primary": "なん",
+  "group": "school",
+  "examples": [
+   "w-nanji"
+  ]
+ },
+ {
+  "id": "kj-本",
+  "kanji": "本",
+  "meaning": "근본 본",
+  "on": [
+   {
+    "kana": "ホン",
+    "ko": "혼"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "もと",
+    "ko": "모토"
+   }
+  ],
+  "primary": "ホン",
+  "group": "school",
+  "examples": [
+   "w-hon",
+   "w-nihon"
+  ]
+ },
+ {
+  "id": "kj-国",
+  "kanji": "国",
+  "meaning": "나라 국",
+  "on": [
+   {
+    "kana": "コク",
+    "ko": "코쿠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "くに",
+    "ko": "쿠니"
+   }
+  ],
+  "primary": "くに",
+  "group": "school",
+  "examples": [
+   "w-kuni",
+   "w-kankoku"
+  ]
+ },
+ {
+  "id": "kj-語",
+  "kanji": "語",
+  "meaning": "말씀 어",
+  "on": [
+   {
+    "kana": "ゴ",
+    "ko": "고"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "かた(る)",
+    "ko": "카타(루)"
+   }
+  ],
+  "primary": "ゴ",
+  "group": "school",
+  "examples": [
+   "w-nihongo",
+   "w-eigo"
+  ]
+ },
+ {
+  "id": "kj-山",
+  "kanji": "山",
+  "meaning": "메 산",
+  "on": [
+   {
+    "kana": "サン",
+    "ko": "산"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "やま",
+    "ko": "야마"
+   }
+  ],
+  "primary": "やま",
+  "group": "nature",
+  "examples": [
+   "w-yama"
+  ]
+ },
+ {
+  "id": "kj-川",
+  "kanji": "川",
+  "meaning": "내 천",
+  "on": [
+   {
+    "kana": "セン",
+    "ko": "센"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "かわ",
+    "ko": "카와"
+   }
+  ],
+  "primary": "かわ",
+  "group": "nature",
+  "examples": [
+   "w-kawa"
+  ]
+ },
+ {
+  "id": "kj-天",
+  "kanji": "天",
+  "meaning": "하늘 천",
+  "on": [
+   {
+    "kana": "テン",
+    "ko": "텐"
+   }
+  ],
+  "kun": [],
+  "primary": "テン",
+  "group": "nature",
+  "examples": [
+   "w-tenki"
+  ]
+ },
+ {
+  "id": "kj-気",
+  "kanji": "気",
+  "meaning": "기운 기",
+  "on": [
+   {
+    "kana": "キ",
+    "ko": "키"
+   },
+   {
+    "kana": "ケ",
+    "ko": "케"
+   }
+  ],
+  "kun": [],
+  "primary": "キ",
+  "group": "nature",
+  "examples": [
+   "w-tenki",
+   "w-genki"
+  ]
+ },
+ {
+  "id": "kj-雨",
+  "kanji": "雨",
+  "meaning": "비 우",
+  "on": [
+   {
+    "kana": "ウ",
+    "ko": "우"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "あめ",
+    "ko": "아메"
+   }
+  ],
+  "primary": "あめ",
+  "group": "nature",
+  "examples": [
+   "w-ame"
+  ]
+ },
+ {
+  "id": "kj-花",
+  "kanji": "花",
+  "meaning": "꽃 화",
+  "on": [
+   {
+    "kana": "カ",
+    "ko": "카"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "はな",
+    "ko": "하나"
+   }
+  ],
+  "primary": "はな",
+  "group": "nature",
+  "examples": [
+   "w-hana"
+  ]
+ },
+ {
+  "id": "kj-電",
+  "kanji": "電",
+  "meaning": "번개 전",
+  "on": [
+   {
+    "kana": "デン",
+    "ko": "덴"
+   }
+  ],
+  "kun": [],
+  "primary": "デン",
+  "group": "nature",
+  "examples": [
+   "w-denwa",
+   "w-densha"
+  ]
+ },
+ {
+  "id": "kj-車",
+  "kanji": "車",
+  "meaning": "수레 차",
+  "on": [
+   {
+    "kana": "シャ",
+    "ko": "샤"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "くるま",
+    "ko": "쿠루마"
+   }
+  ],
+  "primary": "くるま",
+  "group": "nature",
+  "examples": [
+   "w-kuruma",
+   "w-densha"
+  ]
+ },
+ {
+  "id": "kj-大",
+  "kanji": "大",
+  "meaning": "큰 대",
+  "on": [
+   {
+    "kana": "ダイ",
+    "ko": "다이"
+   },
+   {
+    "kana": "タイ",
+    "ko": "타이"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "おお(きい)",
+    "ko": "오-(키-)"
+   }
+  ],
+  "primary": "おお(きい)",
+  "group": "adj",
+  "examples": [
+   "w-ookii",
+   "w-daigaku"
+  ]
+ },
+ {
+  "id": "kj-小",
+  "kanji": "小",
+  "meaning": "작을 소",
+  "on": [
+   {
+    "kana": "ショウ",
+    "ko": "쇼-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "ちい(さい)",
+    "ko": "치-(사이)"
+   },
+   {
+    "kana": "こ",
+    "ko": "코"
+   }
+  ],
+  "primary": "ちい(さい)",
+  "group": "adj",
+  "examples": [
+   "w-chiisai"
+  ]
+ },
+ {
+  "id": "kj-長",
+  "kanji": "長",
+  "meaning": "길 장",
+  "on": [
+   {
+    "kana": "チョウ",
+    "ko": "초-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "なが(い)",
+    "ko": "나가(이)"
+   }
+  ],
+  "primary": "なが(い)",
+  "group": "adj",
+  "examples": [
+   "w-nagai"
+  ]
+ },
+ {
+  "id": "kj-高",
+  "kanji": "高",
+  "meaning": "높을 고",
+  "on": [
+   {
+    "kana": "コウ",
+    "ko": "코-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "たか(い)",
+    "ko": "타카(이)"
+   }
+  ],
+  "primary": "たか(い)",
+  "group": "adj",
+  "examples": [
+   "w-takai"
+  ]
+ },
+ {
+  "id": "kj-安",
+  "kanji": "安",
+  "meaning": "편안 안",
+  "on": [
+   {
+    "kana": "アン",
+    "ko": "안"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "やす(い)",
+    "ko": "야스(이)"
+   }
+  ],
+  "primary": "やす(い)",
+  "group": "adj",
+  "examples": [
+   "w-yasui"
+  ]
+ },
+ {
+  "id": "kj-新",
+  "kanji": "新",
+  "meaning": "새 신",
+  "on": [
+   {
+    "kana": "シン",
+    "ko": "신"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "あたら(しい)",
+    "ko": "아타라(시-)"
+   }
+  ],
+  "primary": "あたら(しい)",
+  "group": "adj",
+  "examples": [
+   "w-atarashii",
+   "w-shinbun"
+  ]
+ },
+ {
+  "id": "kj-見",
+  "kanji": "見",
+  "meaning": "볼 견",
+  "on": [
+   {
+    "kana": "ケン",
+    "ko": "켄"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "み(る)",
+    "ko": "미(루)"
+   }
+  ],
+  "primary": "み(る)",
+  "group": "verb",
+  "examples": [
+   "w-miru"
+  ]
+ },
+ {
+  "id": "kj-行",
+  "kanji": "行",
+  "meaning": "다닐 행",
+  "on": [
+   {
+    "kana": "コウ",
+    "ko": "코-"
+   },
+   {
+    "kana": "ギョウ",
+    "ko": "교-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "い(く)",
+    "ko": "이(쿠)"
+   }
+  ],
+  "primary": "い(く)",
+  "group": "verb",
+  "examples": [
+   "w-iku"
+  ]
+ },
+ {
+  "id": "kj-来",
+  "kanji": "来",
+  "meaning": "올 래",
+  "on": [
+   {
+    "kana": "ライ",
+    "ko": "라이"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "く(る)",
+    "ko": "쿠(루)"
+   }
+  ],
+  "primary": "く(る)",
+  "group": "verb",
+  "examples": [
+   "w-kuru",
+   "w-rainen"
+  ]
+ },
+ {
+  "id": "kj-食",
+  "kanji": "食",
+  "meaning": "먹을 식",
+  "on": [
+   {
+    "kana": "ショク",
+    "ko": "쇼쿠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "た(べる)",
+    "ko": "타(베루)"
+   }
+  ],
+  "primary": "た(べる)",
+  "group": "verb",
+  "examples": [
+   "w-taberu",
+   "w-tabemono"
+  ]
+ },
+ {
+  "id": "kj-飲",
+  "kanji": "飲",
+  "meaning": "마실 음",
+  "on": [
+   {
+    "kana": "イン",
+    "ko": "인"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "の(む)",
+    "ko": "노(무)"
+   }
+  ],
+  "primary": "の(む)",
+  "group": "verb",
+  "examples": [
+   "w-nomu",
+   "w-nomimono"
+  ]
+ },
+ {
+  "id": "kj-書",
+  "kanji": "書",
+  "meaning": "글 서",
+  "on": [
+   {
+    "kana": "ショ",
+    "ko": "쇼"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "か(く)",
+    "ko": "카(쿠)"
+   }
+  ],
+  "primary": "か(く)",
+  "group": "verb",
+  "examples": [
+   "w-kaku",
+   "w-toshokan"
+  ]
+ },
+ {
+  "id": "kj-読",
+  "kanji": "読",
+  "meaning": "읽을 독",
+  "on": [
+   {
+    "kana": "ドク",
+    "ko": "도쿠"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "よ(む)",
+    "ko": "요(무)"
+   }
+  ],
+  "primary": "よ(む)",
+  "group": "verb",
+  "examples": [
+   "w-yomu"
+  ]
+ },
+ {
+  "id": "kj-聞",
+  "kanji": "聞",
+  "meaning": "들을 문",
+  "on": [
+   {
+    "kana": "ブン",
+    "ko": "분"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "き(く)",
+    "ko": "키(쿠)"
+   }
+  ],
+  "primary": "き(く)",
+  "group": "verb",
+  "examples": [
+   "w-kiku",
+   "w-shinbun"
+  ]
+ },
+ {
+  "id": "kj-話",
+  "kanji": "話",
+  "meaning": "말씀 화",
+  "on": [
+   {
+    "kana": "ワ",
+    "ko": "와"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "はな(す)",
+    "ko": "하나(스)"
+   },
+   {
+    "kana": "はなし",
+    "ko": "하나시"
+   }
+  ],
+  "primary": "はな(す)",
+  "group": "verb",
+  "examples": [
+   "w-hanasu",
+   "w-denwa"
+  ]
+ },
+ {
+  "id": "kj-買",
+  "kanji": "買",
+  "meaning": "살 매",
+  "on": [
+   {
+    "kana": "バイ",
+    "ko": "바이"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "か(う)",
+    "ko": "카(우)"
+   }
+  ],
+  "primary": "か(う)",
+  "group": "verb",
+  "examples": [
+   "w-kau"
+  ]
+ },
+ {
+  "id": "kj-休",
+  "kanji": "休",
+  "meaning": "쉴 휴",
+  "on": [
+   {
+    "kana": "キュウ",
+    "ko": "큐-"
+   }
+  ],
+  "kun": [
+   {
+    "kana": "やす(む)",
+    "ko": "야스(무)"
+   }
+  ],
+  "primary": "やす(む)",
+  "group": "verb",
+  "examples": [
+   "w-yasumu"
+  ]
+ }
+]

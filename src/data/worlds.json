@@ -1,0 +1,1535 @@
+[
+ {
+  "id": "w1",
+  "name": "히라가나 마을",
+  "emoji": "🏡",
+  "available": true,
+  "stages": [
+   {
+    "id": "w1-s1",
+    "name": "あ·か행 들판",
+    "kind": "battle",
+    "items": [
+     "h-a",
+     "h-i",
+     "h-u",
+     "h-e",
+     "h-o",
+     "h-ka",
+     "h-ki",
+     "h-ku",
+     "h-ke",
+     "h-ko"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 10,
+    "monster": "slime",
+    "monsterName": "말랑 슬라임"
+   },
+   {
+    "id": "w1-s2",
+    "name": "さ·た행 오솔길",
+    "kind": "battle",
+    "items": [
+     "h-sa",
+     "h-shi",
+     "h-su",
+     "h-se",
+     "h-so",
+     "h-ta",
+     "h-chi",
+     "h-tsu",
+     "h-te",
+     "h-to"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 10,
+    "monster": "mushroom",
+    "monsterName": "버섯돌이"
+   },
+   {
+    "id": "w1-m1",
+    "name": "보너스: 짝맞추기 1",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w1-s3",
+    "name": "な·は행 연못",
+    "kind": "battle",
+    "items": [
+     "h-na",
+     "h-ni",
+     "h-nu",
+     "h-ne",
+     "h-no",
+     "h-ha",
+     "h-hi",
+     "h-fu",
+     "h-he",
+     "h-ho"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 10,
+    "monster": "bat",
+    "monsterName": "박쥐 코우모리"
+   },
+   {
+    "id": "w1-s4",
+    "name": "ま·や·ら행 언덕",
+    "kind": "battle",
+    "items": [
+     "h-ma",
+     "h-mi",
+     "h-mu",
+     "h-me",
+     "h-mo",
+     "h-ya",
+     "h-yu",
+     "h-yo",
+     "h-ra",
+     "h-ri",
+     "h-ru",
+     "h-re",
+     "h-ro"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 13,
+    "monster": "ghost",
+    "monsterName": "유령 오바케"
+   },
+   {
+    "id": "w1-m2",
+    "name": "보너스: 짝맞추기 2",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w1-s5",
+    "name": "わ·を·ん + 46자 복습",
+    "kind": "battle",
+    "items": [
+     "h-wa",
+     "h-wo",
+     "h-n"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 12,
+    "monster": "tanuki",
+    "monsterName": "장난꾸러기 너구리",
+    "review": true
+   },
+   {
+    "id": "w1-s6",
+    "name": "탁음 (が·ざ·だ·ば)",
+    "kind": "battle",
+    "items": [
+     "h-ga",
+     "h-gi",
+     "h-gu",
+     "h-ge",
+     "h-go",
+     "h-za",
+     "h-ji",
+     "h-zu",
+     "h-ze",
+     "h-zo",
+     "h-da",
+     "h-di",
+     "h-du",
+     "h-de",
+     "h-do",
+     "h-ba",
+     "h-bi",
+     "h-bu",
+     "h-be",
+     "h-bo"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 16,
+    "monster": "kappa",
+    "monsterName": "갓파"
+   },
+   {
+    "id": "w1-s7",
+    "name": "반탁음 + 요음 Ⅰ",
+    "kind": "battle",
+    "items": [
+     "h-pa",
+     "h-pi",
+     "h-pu",
+     "h-pe",
+     "h-po",
+     "h-kya",
+     "h-kyu",
+     "h-kyo",
+     "h-sha",
+     "h-shu",
+     "h-sho",
+     "h-cha",
+     "h-chu",
+     "h-cho",
+     "h-nya",
+     "h-nyu",
+     "h-nyo"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 16,
+    "monster": "kitsune",
+    "monsterName": "여우 키츠네"
+   },
+   {
+    "id": "w1-s8",
+    "name": "요음 Ⅱ",
+    "kind": "battle",
+    "items": [
+     "h-hya",
+     "h-hyu",
+     "h-hyo",
+     "h-mya",
+     "h-myu",
+     "h-myo",
+     "h-rya",
+     "h-ryu",
+     "h-ryo",
+     "h-gya",
+     "h-gyu",
+     "h-gyo",
+     "h-ja",
+     "h-ju",
+     "h-jo",
+     "h-bya",
+     "h-byu",
+     "h-byo",
+     "h-pya",
+     "h-pyu",
+     "h-pyo"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 16,
+    "monster": "bat",
+    "monsterName": "왕박쥐"
+   },
+   {
+    "id": "w1-m3",
+    "name": "보너스: 짝맞추기 3",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w1-boss",
+    "name": "보스: 가나 오니",
+    "kind": "boss",
+    "items": [],
+    "review": true,
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 20,
+    "monster": "oni",
+    "monsterName": "가나 오니",
+    "timerScale": 0.8
+   }
+  ]
+ },
+ {
+  "id": "w2",
+  "name": "가타카나 숲",
+  "emoji": "🌲",
+  "available": true,
+  "stages": [
+   {
+    "id": "w2-s1",
+    "name": "ア·カ행 숲길",
+    "kind": "battle",
+    "items": [
+     "k-a",
+     "k-i",
+     "k-u",
+     "k-e",
+     "k-o",
+     "k-ka",
+     "k-ki",
+     "k-ku",
+     "k-ke",
+     "k-ko"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 10,
+    "monster": "kappa",
+    "monsterName": "숲 갓파"
+   },
+   {
+    "id": "w2-s2",
+    "name": "サ·タ행 덤불",
+    "kind": "battle",
+    "items": [
+     "k-sa",
+     "k-shi",
+     "k-su",
+     "k-se",
+     "k-so",
+     "k-ta",
+     "k-chi",
+     "k-tsu",
+     "k-te",
+     "k-to"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 10,
+    "monster": "mushroom",
+    "monsterName": "독버섯"
+   },
+   {
+    "id": "w2-m1",
+    "name": "보너스: 짝맞추기 1",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w2-s3",
+    "name": "ナ·ハ행 샘물",
+    "kind": "battle",
+    "items": [
+     "k-na",
+     "k-ni",
+     "k-nu",
+     "k-ne",
+     "k-no",
+     "k-ha",
+     "k-hi",
+     "k-fu",
+     "k-he",
+     "k-ho"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 10,
+    "monster": "kitsune",
+    "monsterName": "은빛 키츠네"
+   },
+   {
+    "id": "w2-s4",
+    "name": "マ·ヤ·ラ행 고목",
+    "kind": "battle",
+    "items": [
+     "k-ma",
+     "k-mi",
+     "k-mu",
+     "k-me",
+     "k-mo",
+     "k-ya",
+     "k-yu",
+     "k-yo",
+     "k-ra",
+     "k-ri",
+     "k-ru",
+     "k-re",
+     "k-ro"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 13,
+    "monster": "ghost",
+    "monsterName": "숲속 유령"
+   },
+   {
+    "id": "w2-m2",
+    "name": "보너스: 짝맞추기 2",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w2-s5",
+    "name": "ワ·ヲ·ン + 46자 복습",
+    "kind": "battle",
+    "items": [
+     "k-wa",
+     "k-wo",
+     "k-n"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 12,
+    "monster": "tanuki",
+    "monsterName": "숲 너구리",
+    "review": true
+   },
+   {
+    "id": "w2-s6",
+    "name": "탁음·반탁음",
+    "kind": "battle",
+    "items": [
+     "k-ga",
+     "k-gi",
+     "k-gu",
+     "k-ge",
+     "k-go",
+     "k-za",
+     "k-ji",
+     "k-zu",
+     "k-ze",
+     "k-zo",
+     "k-da",
+     "k-di",
+     "k-du",
+     "k-de",
+     "k-do",
+     "k-ba",
+     "k-bi",
+     "k-bu",
+     "k-be",
+     "k-bo",
+     "k-pa",
+     "k-pi",
+     "k-pu",
+     "k-pe",
+     "k-po"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 18,
+    "monster": "slime",
+    "monsterName": "보라 슬라임"
+   },
+   {
+    "id": "w2-s7",
+    "name": "요음",
+    "kind": "battle",
+    "items": [
+     "k-kya",
+     "k-kyu",
+     "k-kyo",
+     "k-sha",
+     "k-shu",
+     "k-sho",
+     "k-cha",
+     "k-chu",
+     "k-cho",
+     "k-nya",
+     "k-nyu",
+     "k-nyo",
+     "k-hya",
+     "k-hyu",
+     "k-hyo",
+     "k-mya",
+     "k-myu",
+     "k-myo",
+     "k-rya",
+     "k-ryu",
+     "k-ryo",
+     "k-gya",
+     "k-gyu",
+     "k-gyo",
+     "k-ja",
+     "k-ju",
+     "k-jo",
+     "k-bya",
+     "k-byu",
+     "k-byo",
+     "k-pya",
+     "k-pyu",
+     "k-pyo"
+    ],
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char"
+    ],
+    "count": 18,
+    "monster": "bat",
+    "monsterName": "그림자 박쥐"
+   },
+   {
+    "id": "w2-s8",
+    "name": "외래어: 음식·물건",
+    "kind": "battle",
+    "items": [
+     "kw-kohi",
+     "kw-jusu",
+     "kw-keki",
+     "kw-pan",
+     "kw-miruku",
+     "kw-chokoreto",
+     "kw-hanbaga",
+     "kw-ramen",
+     "kw-biru",
+     "kw-wain",
+     "kw-aisu",
+     "kw-menyu",
+     "kw-kamera",
+     "kw-terebi",
+     "kw-rajio",
+     "kw-pen",
+     "kw-noto",
+     "kw-pasokon",
+     "kw-sumaho",
+     "kw-shatsu",
+     "kw-sukato"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 15,
+    "monster": "robot",
+    "monsterName": "외래어 로봇"
+   },
+   {
+    "id": "w2-s9",
+    "name": "외래어: 장소·취미",
+    "kind": "battle",
+    "items": [
+     "kw-hoteru",
+     "kw-resutoran",
+     "kw-toire",
+     "kw-depato",
+     "kw-konbini",
+     "kw-erebeta",
+     "kw-basu",
+     "kw-takushi",
+     "kw-tesuto",
+     "kw-nyusu",
+     "kw-arubaito",
+     "kw-gemu",
+     "kw-piano",
+     "kw-gita",
+     "kw-sakka",
+     "kw-tenisu"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 14,
+    "monster": "robot",
+    "monsterName": "외래어 로봇 MK-2"
+   },
+   {
+    "id": "w2-m3",
+    "name": "보너스: 외래어 짝맞추기",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w2-boss",
+    "name": "보스: 가타카나 텐구",
+    "kind": "boss",
+    "items": [],
+    "review": true,
+    "questionTypes": [
+     "char2sound",
+     "sound2char",
+     "listen2char",
+     "word2meaning",
+     "meaning2word",
+     "listen2word"
+    ],
+    "count": 20,
+    "monster": "tengu",
+    "monsterName": "가타카나 텐구",
+    "timerScale": 0.8
+   }
+  ]
+ },
+ {
+  "id": "w3",
+  "name": "단어 시장",
+  "emoji": "🏪",
+  "available": true,
+  "stages": [
+   {
+    "id": "w3-s1",
+    "name": "인사 골목",
+    "kind": "battle",
+    "items": [
+     "w-ohayougozaimasu",
+     "w-konnichiha",
+     "w-konbanha",
+     "w-oyasuminasai",
+     "w-sayounara",
+     "w-arigatou",
+     "w-arigatougozaimasu",
+     "w-sumimasen",
+     "w-gomennasai",
+     "w-hajimemashite",
+     "w-yoroshikuonegaishimasu",
+     "w-itadakimasu",
+     "w-gochisousamadeshita",
+     "w-ittekimasu",
+     "w-tadaima",
+     "w-okaerinasai",
+     "w-hai",
+     "w-iie"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "tanuki",
+    "monsterName": "인사꾼 너구리"
+   },
+   {
+    "id": "w3-s2",
+    "name": "숫자 가게",
+    "kind": "battle",
+    "items": [
+     "w-ichi",
+     "w-ni",
+     "w-san",
+     "w-yon",
+     "w-go",
+     "w-roku",
+     "w-nana",
+     "w-hachi",
+     "w-kyuu",
+     "w-juu",
+     "w-hyaku",
+     "w-sen",
+     "w-man",
+     "w-en",
+     "w-hitotsu",
+     "w-futatsu",
+     "w-mittsu",
+     "w-ikutsu",
+     "w-ikura",
+     "w-hanbun"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "robot",
+    "monsterName": "계산 로봇"
+   },
+   {
+    "id": "w3-m1",
+    "name": "보너스: 단어 짝맞추기 1",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w3-s3",
+    "name": "시간·요일 시계탑",
+    "kind": "battle",
+    "items": [
+     "w-ima",
+     "w-kyou",
+     "w-ashita",
+     "w-kinou",
+     "w-asa",
+     "w-hiru",
+     "w-yoru",
+     "w-mainichi",
+     "w-kotoshi",
+     "w-rainen",
+     "w-kyonen",
+     "w-senshuu",
+     "w-konshuu",
+     "w-raishuu",
+     "w-gozen",
+     "w-gogo",
+     "w-jikan",
+     "w-nanji",
+     "w-nichiyoubi",
+     "w-getsuyoubi",
+     "w-kayoubi",
+     "w-suiyoubi",
+     "w-mokuyoubi",
+     "w-kinyoubi",
+     "w-doyoubi"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "ghost",
+    "monsterName": "시계 유령"
+   },
+   {
+    "id": "w3-s4",
+    "name": "가족·사람 광장",
+    "kind": "battle",
+    "items": [
+     "w-kazoku",
+     "w-chichi",
+     "w-haha",
+     "w-otousan",
+     "w-okaasan",
+     "w-ani",
+     "w-ane",
+     "w-oniisan",
+     "w-oneesan",
+     "w-otouto",
+     "w-imouto",
+     "w-kodomo",
+     "w-hito",
+     "w-otoko",
+     "w-onna",
+     "w-tomodachi",
+     "w-sensei",
+     "w-gakusei",
+     "w-watashi",
+     "w-anata",
+     "w-namae"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "kitsune",
+    "monsterName": "변신 키츠네"
+   },
+   {
+    "id": "w3-m2",
+    "name": "보너스: 단어 짝맞추기 2",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w3-s5",
+    "name": "음식 노점",
+    "kind": "battle",
+    "items": [
+     "w-gohan",
+     "w-mizu",
+     "w-ocha",
+     "w-niku",
+     "w-sakana",
+     "w-yasai",
+     "w-kudamono",
+     "w-tamago",
+     "w-ringo",
+     "w-mikan",
+     "w-sushi",
+     "w-asagohan",
+     "w-hirugohan",
+     "w-bangohan",
+     "w-okashi",
+     "w-kome",
+     "w-satou",
+     "w-bentou",
+     "w-ryouri",
+     "w-tabemono",
+     "w-nomimono"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "mushroom",
+    "monsterName": "먹보 버섯"
+   },
+   {
+    "id": "w3-s6",
+    "name": "장소·자연 지도점",
+    "kind": "battle",
+    "items": [
+     "w-gakkou",
+     "w-ie",
+     "w-eki",
+     "w-mise",
+     "w-byouin",
+     "w-ginkou",
+     "w-yuubinkyoku",
+     "w-kouen",
+     "w-toshokan",
+     "w-daigaku",
+     "w-kaisha",
+     "w-heya",
+     "w-kyoushitsu",
+     "w-kuni",
+     "w-nihon",
+     "w-kankoku",
+     "w-machi",
+     "w-michi",
+     "w-soto",
+     "w-naka",
+     "w-ue",
+     "w-shita",
+     "w-hidari",
+     "w-migi",
+     "w-higashi",
+     "w-nishi",
+     "w-yama",
+     "w-kawa",
+     "w-umi",
+     "w-tenki",
+     "w-ame",
+     "w-hana"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "bat",
+    "monsterName": "길잃은 박쥐"
+   },
+   {
+    "id": "w3-s7",
+    "name": "물건·언어 잡화점",
+    "kind": "battle",
+    "items": [
+     "w-hon",
+     "w-kaban",
+     "w-kutsu",
+     "w-fuku",
+     "w-boushi",
+     "w-tokei",
+     "w-denwa",
+     "w-kuruma",
+     "w-densha",
+     "w-jitensha",
+     "w-hikouki",
+     "w-kasa",
+     "w-tsukue",
+     "w-enpitsu",
+     "w-kami",
+     "w-saifu",
+     "w-shinbun",
+     "w-tegami",
+     "w-nihongo",
+     "w-eigo"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "kappa",
+    "monsterName": "수집가 갓파"
+   },
+   {
+    "id": "w3-m3",
+    "name": "보너스: 단어 짝맞추기 3",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w3-s8",
+    "name": "동사 거리",
+    "kind": "battle",
+    "items": [
+     "w-taberu",
+     "w-nomu",
+     "w-miru",
+     "w-kiku",
+     "w-yomu",
+     "w-kaku",
+     "w-hanasu",
+     "w-iku",
+     "w-kuru",
+     "w-kaeru",
+     "w-kau",
+     "w-neru",
+     "w-okiru",
+     "w-yasumu",
+     "w-hataraku",
+     "w-benkyousuru",
+     "w-au",
+     "w-matsu",
+     "w-wakaru",
+     "w-aru",
+     "w-iru"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "slime",
+    "monsterName": "부지런 슬라임"
+   },
+   {
+    "id": "w3-s9",
+    "name": "형용사 거리",
+    "kind": "battle",
+    "items": [
+     "w-ookii",
+     "w-chiisai",
+     "w-takai",
+     "w-yasui",
+     "w-atarashii",
+     "w-furui",
+     "w-nagai",
+     "w-mijikai",
+     "w-atsui",
+     "w-samui",
+     "w-oishii",
+     "w-ii",
+     "w-warui",
+     "w-omoshiroi",
+     "w-tanoshii",
+     "w-isogashii",
+     "w-muzukashii",
+     "w-shiroi",
+     "w-akai",
+     "w-genki",
+     "w-kirei",
+     "w-suki"
+    ],
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 16,
+    "monster": "tengu",
+    "monsterName": "꼬마 텐구"
+   },
+   {
+    "id": "w3-boss",
+    "name": "보스: 시장 오니",
+    "kind": "boss",
+    "items": [],
+    "review": true,
+    "questionTypes": [
+     "word2meaning",
+     "meaning2word",
+     "listen2word",
+     "listen2meaning"
+    ],
+    "count": 20,
+    "monster": "oni",
+    "monsterName": "시장 오니",
+    "timerScale": 0.8
+   }
+  ]
+ },
+ {
+  "id": "w4",
+  "name": "한자 신전",
+  "emoji": "⛩️",
+  "available": true,
+  "stages": [
+   {
+    "id": "w4-s1",
+    "name": "숫자 한자",
+    "kind": "battle",
+    "items": [
+     "kj-一",
+     "kj-二",
+     "kj-三",
+     "kj-四",
+     "kj-五",
+     "kj-六",
+     "kj-七",
+     "kj-八",
+     "kj-九",
+     "kj-十"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 10,
+    "monster": "slime",
+    "monsterName": "돌 슬라임"
+   },
+   {
+    "id": "w4-s2",
+    "name": "요일·큰 수",
+    "kind": "battle",
+    "items": [
+     "kj-日",
+     "kj-月",
+     "kj-火",
+     "kj-水",
+     "kj-木",
+     "kj-金",
+     "kj-土",
+     "kj-百",
+     "kj-千",
+     "kj-万"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 10,
+    "monster": "ghost",
+    "monsterName": "달빛 유령"
+   },
+   {
+    "id": "w4-m1",
+    "name": "보너스: 한자 짝맞추기 1",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w4-s3",
+    "name": "시간 한자",
+    "kind": "battle",
+    "items": [
+     "kj-円",
+     "kj-半",
+     "kj-年",
+     "kj-時",
+     "kj-分",
+     "kj-週",
+     "kj-今",
+     "kj-午",
+     "kj-前",
+     "kj-後",
+     "kj-毎"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 11,
+    "monster": "bat",
+    "monsterName": "시간 박쥐"
+   },
+   {
+    "id": "w4-s4",
+    "name": "위치·방향",
+    "kind": "battle",
+    "items": [
+     "kj-上",
+     "kj-下",
+     "kj-中",
+     "kj-左",
+     "kj-右",
+     "kj-外",
+     "kj-東",
+     "kj-西"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 8,
+    "monster": "kitsune",
+    "monsterName": "신전 키츠네"
+   },
+   {
+    "id": "w4-s5",
+    "name": "사람 한자",
+    "kind": "battle",
+    "items": [
+     "kj-人",
+     "kj-子",
+     "kj-女",
+     "kj-男",
+     "kj-父",
+     "kj-母",
+     "kj-友",
+     "kj-先",
+     "kj-生"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 9,
+    "monster": "tanuki",
+    "monsterName": "신전 너구리"
+   },
+   {
+    "id": "w4-m2",
+    "name": "보너스: 한자 짝맞추기 2",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w4-s6",
+    "name": "학교·나라·말",
+    "kind": "battle",
+    "items": [
+     "kj-学",
+     "kj-校",
+     "kj-名",
+     "kj-何",
+     "kj-本",
+     "kj-国",
+     "kj-語"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 7,
+    "monster": "robot",
+    "monsterName": "서예 로봇"
+   },
+   {
+    "id": "w4-s7",
+    "name": "자연·탈것",
+    "kind": "battle",
+    "items": [
+     "kj-山",
+     "kj-川",
+     "kj-天",
+     "kj-気",
+     "kj-雨",
+     "kj-花",
+     "kj-電",
+     "kj-車"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 8,
+    "monster": "kappa",
+    "monsterName": "비의 갓파"
+   },
+   {
+    "id": "w4-s8",
+    "name": "형용사 한자",
+    "kind": "battle",
+    "items": [
+     "kj-大",
+     "kj-小",
+     "kj-長",
+     "kj-高",
+     "kj-安",
+     "kj-新"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 6,
+    "monster": "mushroom",
+    "monsterName": "큰버섯"
+   },
+   {
+    "id": "w4-s9",
+    "name": "동사 한자",
+    "kind": "battle",
+    "items": [
+     "kj-見",
+     "kj-行",
+     "kj-来",
+     "kj-食",
+     "kj-飲",
+     "kj-書",
+     "kj-読",
+     "kj-聞",
+     "kj-話",
+     "kj-買",
+     "kj-休"
+    ],
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 11,
+    "monster": "tengu",
+    "monsterName": "수행 텐구"
+   },
+   {
+    "id": "w4-m3",
+    "name": "보너스: 한자 짝맞추기 3",
+    "kind": "match",
+    "items": [],
+    "review": true,
+    "questionTypes": [],
+    "count": 6
+   },
+   {
+    "id": "w4-boss",
+    "name": "보스: 한자 대마왕",
+    "kind": "boss",
+    "items": [],
+    "review": true,
+    "questionTypes": [
+     "kanji2meaning",
+     "meaning2kanji",
+     "kanji2reading",
+     "listen2kanji"
+    ],
+    "count": 20,
+    "monster": "oni",
+    "monsterName": "한자 대마왕",
+    "timerScale": 0.8
+   }
+  ]
+ },
+ {
+  "id": "w5",
+  "name": "문법 성",
+  "emoji": "🏯",
+  "available": true,
+  "stages": [
+   {
+    "id": "w5-s1",
+    "name": "は·です 입구",
+    "kind": "battle",
+    "items": [
+     "g-wa-01",
+     "g-wa-02",
+     "g-wa-03",
+     "g-wa-04",
+     "g-wa-05",
+     "g-wa-06",
+     "g-wa-07",
+     "g-wa-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "tanuki",
+    "monsterName": "문지기 너구리",
+    "lesson": "wa"
+   },
+   {
+    "id": "w5-s2",
+    "name": "が·있다 복도",
+    "kind": "battle",
+    "items": [
+     "g-ga-01",
+     "g-ga-02",
+     "g-ga-03",
+     "g-ga-04",
+     "g-ga-05",
+     "g-ga-06",
+     "g-ga-07",
+     "g-ga-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "slime",
+    "monsterName": "성의 슬라임",
+    "lesson": "ga"
+   },
+   {
+    "id": "w5-s3",
+    "name": "を 회랑",
+    "kind": "battle",
+    "items": [
+     "g-wo-01",
+     "g-wo-02",
+     "g-wo-03",
+     "g-wo-04",
+     "g-wo-05",
+     "g-wo-06",
+     "g-wo-07",
+     "g-wo-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "mushroom",
+    "monsterName": "버섯 병사",
+    "lesson": "wo"
+   },
+   {
+    "id": "w5-s4",
+    "name": "に 탑",
+    "kind": "battle",
+    "items": [
+     "g-ni-01",
+     "g-ni-02",
+     "g-ni-03",
+     "g-ni-04",
+     "g-ni-05",
+     "g-ni-06",
+     "g-ni-07",
+     "g-ni-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "bat",
+    "monsterName": "탑의 박쥐",
+    "lesson": "ni"
+   },
+   {
+    "id": "w5-s5",
+    "name": "で 정원",
+    "kind": "battle",
+    "items": [
+     "g-de-01",
+     "g-de-02",
+     "g-de-03",
+     "g-de-04",
+     "g-de-05",
+     "g-de-06",
+     "g-de-07",
+     "g-de-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "kappa",
+    "monsterName": "정원 갓파",
+    "lesson": "de"
+   },
+   {
+    "id": "w5-s6",
+    "name": "です 활용의 방",
+    "kind": "battle",
+    "items": [
+     "g-desu-01",
+     "g-desu-02",
+     "g-desu-03",
+     "g-desu-04",
+     "g-desu-05",
+     "g-desu-06",
+     "g-desu-07",
+     "g-desu-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "ghost",
+    "monsterName": "성의 유령",
+    "lesson": "desu"
+   },
+   {
+    "id": "w5-s7",
+    "name": "ます 활용의 방",
+    "kind": "battle",
+    "items": [
+     "g-masu-01",
+     "g-masu-02",
+     "g-masu-03",
+     "g-masu-04",
+     "g-masu-05",
+     "g-masu-06",
+     "g-masu-07",
+     "g-masu-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "kitsune",
+    "monsterName": "성의 키츠네",
+    "lesson": "masu"
+   },
+   {
+    "id": "w5-s8",
+    "name": "동사 변신의 방",
+    "kind": "battle",
+    "items": [
+     "g-verb-01",
+     "g-verb-02",
+     "g-verb-03",
+     "g-verb-04",
+     "g-verb-05",
+     "g-verb-06",
+     "g-verb-07",
+     "g-verb-08",
+     "g-verb-09",
+     "g-verb-10"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 10,
+    "monster": "robot",
+    "monsterName": "변신 로봇",
+    "lesson": "verb"
+   },
+   {
+    "id": "w5-s9",
+    "name": "문장 만들기 홀",
+    "kind": "battle",
+    "items": [
+     "g-order-01",
+     "g-order-02",
+     "g-order-03",
+     "g-order-04",
+     "g-order-05",
+     "g-order-06",
+     "g-order-07",
+     "g-order-08"
+    ],
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 8,
+    "monster": "tengu",
+    "monsterName": "어순 텐구",
+    "lesson": "order"
+   },
+   {
+    "id": "w5-boss",
+    "name": "보스: 문법 성의 쇼군",
+    "kind": "boss",
+    "items": [],
+    "review": true,
+    "questionTypes": [
+     "gfill",
+     "gorder",
+     "gform",
+     "listen2sentence"
+    ],
+    "count": 15,
+    "monster": "oni",
+    "monsterName": "문법 쇼군",
+    "timerScale": 1
+   }
+  ]
+ }
+]

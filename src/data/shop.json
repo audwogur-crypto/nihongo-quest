@@ -1,0 +1,21 @@
+[
+ { "id": "hat-band-red", "slot": "hat", "name": "빨간 머리띠", "price": 0, "level": 1 },
+ { "id": "hat-band-blue", "slot": "hat", "name": "파란 머리띠", "price": 30, "level": 1 },
+ { "id": "hat-cap", "slot": "hat", "name": "야구 모자", "price": 60, "level": 2 },
+ { "id": "hat-cat", "slot": "hat", "name": "고양이 귀", "price": 120, "level": 3 },
+ { "id": "hat-straw", "slot": "hat", "name": "밀짚모자", "price": 150, "level": 4 },
+ { "id": "hat-ninja", "slot": "hat", "name": "닌자 두건", "price": 250, "level": 6 },
+ { "id": "hat-crown", "slot": "hat", "name": "왕관", "price": 500, "level": 10 },
+ { "id": "outfit-blue", "slot": "outfit", "name": "파란 옷", "price": 0, "level": 1 },
+ { "id": "outfit-red", "slot": "outfit", "name": "빨간 옷", "price": 40, "level": 1 },
+ { "id": "outfit-green", "slot": "outfit", "name": "초록 옷", "price": 40, "level": 2 },
+ { "id": "outfit-yukata", "slot": "outfit", "name": "유카타", "price": 200, "level": 4 },
+ { "id": "outfit-ninja", "slot": "outfit", "name": "닌자복", "price": 300, "level": 6 },
+ { "id": "outfit-gold", "slot": "outfit", "name": "황금 갑옷", "price": 600, "level": 12 },
+ { "id": "hand-none", "slot": "hand", "name": "빈손", "price": 0, "level": 1 },
+ { "id": "hand-onigiri", "slot": "hand", "name": "주먹밥", "price": 50, "level": 1 },
+ { "id": "hand-fan", "slot": "hand", "name": "부채", "price": 80, "level": 2 },
+ { "id": "hand-brush", "slot": "hand", "name": "서예 붓", "price": 120, "level": 3 },
+ { "id": "hand-sword", "slot": "hand", "name": "나무 칼", "price": 200, "level": 5 },
+ { "id": "hand-wand", "slot": "hand", "name": "마법 지팡이", "price": 350, "level": 8 }
+]

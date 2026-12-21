@@ -1,0 +1,372 @@
+[
+ {
+  "id": "kw-kohi",
+  "word": "コーヒー",
+  "kana": "コーヒー",
+  "ko": "코-히-",
+  "meaning": [
+   "커피"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-jusu",
+  "word": "ジュース",
+  "kana": "ジュース",
+  "ko": "주-스",
+  "meaning": [
+   "주스"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-keki",
+  "word": "ケーキ",
+  "kana": "ケーキ",
+  "ko": "케-키",
+  "meaning": [
+   "케이크"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-pan",
+  "word": "パン",
+  "kana": "パン",
+  "ko": "판",
+  "meaning": [
+   "빵"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-miruku",
+  "word": "ミルク",
+  "kana": "ミルク",
+  "ko": "미루쿠",
+  "meaning": [
+   "우유"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-chokoreto",
+  "word": "チョコレート",
+  "kana": "チョコレート",
+  "ko": "초코레-토",
+  "meaning": [
+   "초콜릿"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-hanbaga",
+  "word": "ハンバーガー",
+  "kana": "ハンバーガー",
+  "ko": "한바-가-",
+  "meaning": [
+   "햄버거"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-ramen",
+  "word": "ラーメン",
+  "kana": "ラーメン",
+  "ko": "라-멘",
+  "meaning": [
+   "라멘"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-biru",
+  "word": "ビール",
+  "kana": "ビール",
+  "ko": "비-루",
+  "meaning": [
+   "맥주"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-wain",
+  "word": "ワイン",
+  "kana": "ワイン",
+  "ko": "와인",
+  "meaning": [
+   "와인"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-aisu",
+  "word": "アイス",
+  "kana": "アイス",
+  "ko": "아이스",
+  "meaning": [
+   "아이스크림"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-menyu",
+  "word": "メニュー",
+  "kana": "メニュー",
+  "ko": "메뉴-",
+  "meaning": [
+   "메뉴"
+  ],
+  "topic": "food"
+ },
+ {
+  "id": "kw-kamera",
+  "word": "カメラ",
+  "kana": "カメラ",
+  "ko": "카메라",
+  "meaning": [
+   "카메라"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-terebi",
+  "word": "テレビ",
+  "kana": "テレビ",
+  "ko": "테레비",
+  "meaning": [
+   "텔레비전"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-rajio",
+  "word": "ラジオ",
+  "kana": "ラジオ",
+  "ko": "라지오",
+  "meaning": [
+   "라디오"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-pen",
+  "word": "ペン",
+  "kana": "ペン",
+  "ko": "펜",
+  "meaning": [
+   "펜"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-noto",
+  "word": "ノート",
+  "kana": "ノート",
+  "ko": "노-토",
+  "meaning": [
+   "공책"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-pasokon",
+  "word": "パソコン",
+  "kana": "パソコン",
+  "ko": "파소콘",
+  "meaning": [
+   "컴퓨터"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-sumaho",
+  "word": "スマホ",
+  "kana": "スマホ",
+  "ko": "스마호",
+  "meaning": [
+   "스마트폰"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-shatsu",
+  "word": "シャツ",
+  "kana": "シャツ",
+  "ko": "샤츠",
+  "meaning": [
+   "셔츠"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-sukato",
+  "word": "スカート",
+  "kana": "スカート",
+  "ko": "스카-토",
+  "meaning": [
+   "치마"
+  ],
+  "topic": "thing"
+ },
+ {
+  "id": "kw-hoteru",
+  "word": "ホテル",
+  "kana": "ホテル",
+  "ko": "호테루",
+  "meaning": [
+   "호텔"
+  ],
+  "topic": "place"
+ },
+ {
+  "id": "kw-resutoran",
+  "word": "レストラン",
+  "kana": "レストラン",
+  "ko": "레스토란",
+  "meaning": [
+   "레스토랑"
+  ],
+  "topic": "place"
+ },
+ {
+  "id": "kw-toire",
+  "word": "トイレ",
+  "kana": "トイレ",
+  "ko": "토이레",
+  "meaning": [
+   "화장실"
+  ],
+  "topic": "place"
+ },
+ {
+  "id": "kw-depato",
+  "word": "デパート",
+  "kana": "デパート",
+  "ko": "데파-토",
+  "meaning": [
+   "백화점"
+  ],
+  "topic": "place"
+ },
+ {
+  "id": "kw-konbini",
+  "word": "コンビニ",
+  "kana": "コンビニ",
+  "ko": "콘비니",
+  "meaning": [
+   "편의점"
+  ],
+  "topic": "place"
+ },
+ {
+  "id": "kw-erebeta",
+  "word": "エレベーター",
+  "kana": "エレベーター",
+  "ko": "에레베-타-",
+  "meaning": [
+   "엘리베이터"
+  ],
+  "topic": "place"
+ },
+ {
+  "id": "kw-basu",
+  "word": "バス",
+  "kana": "バス",
+  "ko": "바스",
+  "meaning": [
+   "버스"
+  ],
+  "topic": "transport"
+ },
+ {
+  "id": "kw-takushi",
+  "word": "タクシー",
+  "kana": "タクシー",
+  "ko": "타쿠시-",
+  "meaning": [
+   "택시"
+  ],
+  "topic": "transport"
+ },
+ {
+  "id": "kw-tesuto",
+  "word": "テスト",
+  "kana": "テスト",
+  "ko": "테스토",
+  "meaning": [
+   "시험"
+  ],
+  "topic": "etc"
+ },
+ {
+  "id": "kw-nyusu",
+  "word": "ニュース",
+  "kana": "ニュース",
+  "ko": "뉴-스",
+  "meaning": [
+   "뉴스"
+  ],
+  "topic": "etc"
+ },
+ {
+  "id": "kw-arubaito",
+  "word": "アルバイト",
+  "kana": "アルバイト",
+  "ko": "아루바이토",
+  "meaning": [
+   "아르바이트"
+  ],
+  "topic": "etc"
+ },
+ {
+  "id": "kw-gemu",
+  "word": "ゲーム",
+  "kana": "ゲーム",
+  "ko": "게-무",
+  "meaning": [
+   "게임"
+  ],
+  "topic": "hobby"
+ },
+ {
+  "id": "kw-piano",
+  "word": "ピアノ",
+  "kana": "ピアノ",
+  "ko": "피아노",
+  "meaning": [
+   "피아노"
+  ],
+  "topic": "hobby"
+ },
+ {
+  "id": "kw-gita",
+  "word": "ギター",
+  "kana": "ギター",
+  "ko": "기타-",
+  "meaning": [
+   "기타(악기)"
+  ],
+  "topic": "hobby"
+ },
+ {
+  "id": "kw-sakka",
+  "word": "サッカー",
+  "kana": "サッカー",
+  "ko": "삿카-",
+  "meaning": [
+   "축구"
+  ],
+  "topic": "hobby"
+ },
+ {
+  "id": "kw-tenisu",
+  "word": "テニス",
+  "kana": "テニス",
+  "ko": "테니스",
+  "meaning": [
+   "테니스"
+  ],
+  "topic": "hobby"
+ }
+]
